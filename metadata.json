@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Store Ratings",
+  "description": "Role-based store directory and rating platform with administrator analytics, store owner insights, and verified user reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
